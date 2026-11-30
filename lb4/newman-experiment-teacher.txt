@@ -1,0 +1,50 @@
+newman
+
+Lab 4 - API Testing
+
+→ 01 GET with Params
+  GET https://postman-echo.com/get?name=Maksym&role=student [200 OK, 1.35kB, 263ms]
+  ✓  Status code is 200
+  ✓  Content-Type is JSON
+  ✓  Query param name is Maksym
+  1. Query param role is student
+
+→ 02 POST JSON
+  POST https://postman-echo.com/post [200 OK, 1.36kB, 174ms]
+  ✓  Status code is 200
+  ✓  Response contains data
+  ✓  Product is Backpack
+  ✓  Quantity is 2
+  ✓  Quantity is a number
+
+→ 03 Negative - 404
+  GET https://postman-echo.com/status/404 [404 Not Found, 468B, 182ms]
+  ✓  Status code is 404
+  ✓  Response status is 404
+
+┌─────────────────────────┬────────────────────┬────────────────────┐
+│                         │           executed │             failed │
+├─────────────────────────┼────────────────────┼────────────────────┤
+│              iterations │                  1 │                  0 │
+├─────────────────────────┼────────────────────┼────────────────────┤
+│                requests │                  3 │                  0 │
+├─────────────────────────┼────────────────────┼────────────────────┤
+│            test-scripts │                  3 │                  0 │
+├─────────────────────────┼────────────────────┼────────────────────┤
+│      prerequest-scripts │                  0 │                  0 │
+├─────────────────────────┼────────────────────┼────────────────────┤
+│              assertions │                 11 │                  1 │
+├─────────────────────────┴────────────────────┴────────────────────┤
+│ total run duration: 702ms                                         │
+├───────────────────────────────────────────────────────────────────┤
+│ total data received: 1.22kB (approx)                              │
+├───────────────────────────────────────────────────────────────────┤
+│ average response time: 206ms [min: 174ms, max: 263ms, s.d.: 40ms] │
+└───────────────────────────────────────────────────────────────────┘
+
+[31m  # [39m[31m failure        [39m[31m detail                                       [39m
+[90m    [39m[90m                [39m[90m                                              [39m
+ 1.  AssertionError  Query param role is student                  
+                     expected 'student' to deeply equal 'teacher' 
+                     at assertion:3 in test-script                
+                     inside "01 GET with Params"                  
