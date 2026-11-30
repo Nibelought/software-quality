@@ -1,0 +1,596 @@
+{
+ "version": "159.0.8154.6",
+ "standard_user": {
+  "loginMs": 83,
+  "items": [
+   {
+    "name": "Sauce Labs Backpack",
+    "price": "$29.99",
+    "img": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Sauce Labs Bike Light",
+    "price": "$9.99",
+    "img": "/assets/bike-light-1200x1500-DxcZRFOA.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Sauce Labs Bolt T-Shirt",
+    "price": "$15.99",
+    "img": "/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Sauce Labs Fleece Jacket",
+    "price": "$49.99",
+    "img": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Sauce Labs Onesie",
+    "price": "$7.99",
+    "img": "/assets/red-onesie-1200x1500-BrSuq0ic.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Test.allTheThings() T-Shirt (Red)",
+    "price": "$15.99",
+    "img": "/assets/red-tatt-1200x1500-E-qp6aYf.jpg",
+    "btn": "Add to cart"
+   }
+  ],
+  "sortZA": [
+   "Test.allTheThings() T-Shirt (Red)",
+   "Sauce Labs Onesie",
+   "Sauce Labs Fleece Jacket",
+   "Sauce Labs Bolt T-Shirt",
+   "Sauce Labs Bike Light",
+   "Sauce Labs Backpack"
+  ],
+  "sortLoHi": [
+   "$7.99",
+   "$9.99",
+   "$15.99",
+   "$15.99",
+   "$29.99",
+   "$49.99"
+  ],
+  "dialogsAfterSort": [],
+  "add": {
+   "sauce-labs-backpack": "ok(Remove shown)",
+   "sauce-labs-bike-light": "ok(Remove shown)",
+   "sauce-labs-bolt-t-shirt": "ok(Remove shown)",
+   "sauce-labs-fleece-jacket": "ok(Remove shown)",
+   "sauce-labs-onesie": "ok(Remove shown)",
+   "test.allthethings()-t-shirt-(red)": "ok(Remove shown)"
+  },
+  "badgeAfterAdd": "6",
+  "remove": {
+   "sauce-labs-backpack": "ok",
+   "sauce-labs-bike-light": "ok",
+   "sauce-labs-bolt-t-shirt": "ok",
+   "sauce-labs-fleece-jacket": "ok",
+   "sauce-labs-onesie": "ok",
+   "test.allthethings()-t-shirt-(red)": "ok"
+  },
+  "badgeAfterRemove": null,
+  "dialogsAfterAdd": [],
+  "badgeBeforeCart": "3",
+  "cartUrl": "https://www.saucedemo.com/cart.html",
+  "cart": [
+   "1 | Sauce Labs Backpack | carry.allTheThings() with the slee ...$29.99",
+   "1 | Sauce Labs Bike Light | A red light isn't the desired st ...$9.99",
+   "1 | Sauce Labs Bolt T-Shirt | Get your testing superhero on  ...$15.99"
+  ],
+  "formValues": [
+   "firstName",
+   "lastName",
+   "postalCode",
+   "continue",
+   "Maksym",
+   "Dziuman",
+   "49000",
+   "Continue"
+  ],
+  "afterContinueUrl": "https://www.saucedemo.com/checkout-step-two.html",
+  "formError": null,
+  "overview": "Open Menu | Swag Labs | 3 | Checkout: Overview | QTYDescription | 1 | Sauce Labs Backpack | carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection. | $29.99 | 1 | Sauce Labs Bike Light | A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included. | $9.99 | 1 | Sauce Labs Bolt T-Shirt | Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt. | $15.99 | Payment Information: | SauceCard #31337 | Shipping Information: | Free Pony Exp",
+  "finishUrl": "https://www.saucedemo.com/checkout-complete.html",
+  "finishText": "Open Menu | Swag Labs | Checkout: Complete! | Thank you for your order! | Your order has been dispatched, and will arrive just as fast as the pony can get there! | Back Home | Generate PDF order | X | Facebook | LinkedIn | © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy",
+  "badgeAfterFinish": null,
+  "detailUrl": "https://www.saucedemo.com/inventory-item.html?id=4",
+  "detailName": "Sauce Labs Backpack",
+  "dialogsTotal": [],
+  "errors": [
+   "console: Permissions policy violation: unload is not allowed in this document.",
+   "console: Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+   "console: Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+   "console: Failed to load resource: the server responded with a status of 404 ()",
+   "console: Permissions policy violation: unload is not allowed in this document.",
+   "console: Failed to load resource: the server responded with a status of 404 ()",
+   "console: Permissions policy violation: unload is not allowed in this document.",
+   "console: Failed to load resource: the server responded with a status of 404 ()",
+   "console: Permissions policy violation: unload is not allowed in this document."
+  ]
+ },
+ "performance_glitch_user": {
+  "loginMs": 5100,
+  "items": [
+   {
+    "name": "Sauce Labs Backpack",
+    "price": "$29.99",
+    "img": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Sauce Labs Bike Light",
+    "price": "$9.99",
+    "img": "/assets/bike-light-1200x1500-DxcZRFOA.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Sauce Labs Bolt T-Shirt",
+    "price": "$15.99",
+    "img": "/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Sauce Labs Fleece Jacket",
+    "price": "$49.99",
+    "img": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Sauce Labs Onesie",
+    "price": "$7.99",
+    "img": "/assets/red-onesie-1200x1500-BrSuq0ic.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Test.allTheThings() T-Shirt (Red)",
+    "price": "$15.99",
+    "img": "/assets/red-tatt-1200x1500-E-qp6aYf.jpg",
+    "btn": "Add to cart"
+   }
+  ],
+  "sortZA": [
+   "Test.allTheThings() T-Shirt (Red)",
+   "Sauce Labs Onesie",
+   "Sauce Labs Fleece Jacket",
+   "Sauce Labs Bolt T-Shirt",
+   "Sauce Labs Bike Light",
+   "Sauce Labs Backpack"
+  ],
+  "sortLoHi": [
+   "$7.99",
+   "$9.99",
+   "$15.99",
+   "$15.99",
+   "$29.99",
+   "$49.99"
+  ],
+  "dialogsAfterSort": [],
+  "add": {
+   "sauce-labs-backpack": "click-failNO Remove button",
+   "sauce-labs-bike-light": "ok(Remove shown)",
+   "sauce-labs-bolt-t-shirt": "ok(Remove shown)",
+   "sauce-labs-fleece-jacket": "ok(Remove shown)",
+   "sauce-labs-onesie": "ok(Remove shown)",
+   "test.allthethings()-t-shirt-(red)": "ok(Remove shown)"
+  },
+  "badgeAfterAdd": "5",
+  "remove": {
+   "sauce-labs-backpack": "n/a(no Remove)",
+   "sauce-labs-bike-light": "ok",
+   "sauce-labs-bolt-t-shirt": "ok",
+   "sauce-labs-fleece-jacket": "ok",
+   "sauce-labs-onesie": "ok",
+   "test.allthethings()-t-shirt-(red)": "ok"
+  },
+  "badgeAfterRemove": null,
+  "dialogsAfterAdd": [],
+  "badgeBeforeCart": "1",
+  "cartUrl": "https://www.saucedemo.com/cart.html",
+  "cart": [
+   "1 | Sauce Labs Bolt T-Shirt | Get your testing superhero on  ...$15.99"
+  ],
+  "formValues": [
+   "firstName",
+   "lastName",
+   "postalCode",
+   "continue",
+   "Maksym",
+   "Dziuman",
+   "49000",
+   "Continue"
+  ],
+  "afterContinueUrl": "https://www.saucedemo.com/checkout-step-two.html",
+  "formError": null,
+  "overview": "Open Menu | Swag Labs | 1 | Checkout: Overview | QTYDescription | 1 | Sauce Labs Bolt T-Shirt | Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt. | $15.99 | Payment Information: | SauceCard #31337 | Shipping Information: | Free Pony Express Delivery! | Price Total | Item total: $15.99 | Tax: $1.28 | Total: $17.27 | Cancel | Finish | X | Facebook | LinkedIn | © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy",
+  "finishUrl": "https://www.saucedemo.com/checkout-complete.html",
+  "finishText": "Open Menu | Swag Labs | Checkout: Complete! | Thank you for your order! | Your order has been dispatched, and will arrive just as fast as the pony can get there! | Back Home | Generate PDF order | X | Facebook | LinkedIn | © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy",
+  "badgeAfterFinish": null,
+  "detailUrl": "https://www.saucedemo.com/inventory-item.html?id=4",
+  "detailName": "Sauce Labs Backpack",
+  "dialogsTotal": [],
+  "errors": [
+   "console: Permissions policy violation: unload is not allowed in this document.",
+   "console: Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+   "console: Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+   "console: Failed to load resource: the server responded with a status of 404 ()",
+   "console: Permissions policy violation: unload is not allowed in this document.",
+   "console: Failed to load resource: the server responded with a status of 404 ()",
+   "console: Permissions policy violation: unload is not allowed in this document.",
+   "console: Failed to load resource: the server responded with a status of 404 ()",
+   "console: Permissions policy violation: unload is not allowed in this document."
+  ]
+ },
+ "problem_user": {
+  "loginMs": 64,
+  "items": [
+   {
+    "name": "Sauce Labs Backpack",
+    "price": "$29.99",
+    "img": "/assets/sl-404-Cq1a9k9X.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Sauce Labs Bike Light",
+    "price": "$9.99",
+    "img": "/assets/sl-404-Cq1a9k9X.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Sauce Labs Bolt T-Shirt",
+    "price": "$15.99",
+    "img": "/assets/sl-404-Cq1a9k9X.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Sauce Labs Fleece Jacket",
+    "price": "$49.99",
+    "img": "/assets/sl-404-Cq1a9k9X.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Sauce Labs Onesie",
+    "price": "$7.99",
+    "img": "/assets/sl-404-Cq1a9k9X.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Test.allTheThings() T-Shirt (Red)",
+    "price": "$15.99",
+    "img": "/assets/sl-404-Cq1a9k9X.jpg",
+    "btn": "Add to cart"
+   }
+  ],
+  "sortZA": [
+   "Sauce Labs Backpack",
+   "Sauce Labs Bike Light",
+   "Sauce Labs Bolt T-Shirt",
+   "Sauce Labs Fleece Jacket",
+   "Sauce Labs Onesie",
+   "Test.allTheThings() T-Shirt (Red)"
+  ],
+  "sortLoHi": [
+   "$29.99",
+   "$9.99",
+   "$15.99",
+   "$49.99",
+   "$7.99",
+   "$15.99"
+  ],
+  "dialogsAfterSort": [],
+  "add": {
+   "sauce-labs-backpack": "ok(Remove shown)",
+   "sauce-labs-bike-light": "ok(Remove shown)",
+   "sauce-labs-bolt-t-shirt": "NO Remove button",
+   "sauce-labs-fleece-jacket": "NO Remove button",
+   "sauce-labs-onesie": "ok(Remove shown)",
+   "test.allthethings()-t-shirt-(red)": "NO Remove button"
+  },
+  "badgeAfterAdd": "3",
+  "remove": {
+   "sauce-labs-backpack": "Remove still shown",
+   "sauce-labs-bike-light": "Remove still shown",
+   "sauce-labs-bolt-t-shirt": "n/a(no Remove)",
+   "sauce-labs-fleece-jacket": "n/a(no Remove)",
+   "sauce-labs-onesie": "Remove still shown",
+   "test.allthethings()-t-shirt-(red)": "n/a(no Remove)"
+  },
+  "badgeAfterRemove": "3",
+  "dialogsAfterAdd": [],
+  "badgeBeforeCart": "3",
+  "cartUrl": "https://www.saucedemo.com/cart.html",
+  "cart": [
+   "1 | Sauce Labs Backpack | carry.allTheThings() with the slee ...$29.99",
+   "1 | Sauce Labs Bike Light | A red light isn't the desired st ...$9.99",
+   "1 | Sauce Labs Onesie | Rib snap infant onesie for the junio ...$7.99"
+  ],
+  "formValues": [
+   "firstName",
+   "lastName",
+   "postalCode",
+   "continue",
+   "Dziuman",
+   "",
+   "49000",
+   "Continue"
+  ],
+  "afterContinueUrl": "https://www.saucedemo.com/checkout-step-one.html",
+  "formError": "Error: Last Name is required",
+  "overview": "Open Menu | Swag Labs | 3 | Checkout: Your Information | Error: Last Name is required | Cancel | X | Facebook | LinkedIn | © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy",
+  "finishErr": "TimeoutError: page.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-tes",
+  "finishUrl": "https://www.saucedemo.com/checkout-step-one.html",
+  "finishText": "Open Menu | Swag Labs | 3 | Checkout: Your Information | Error: Last Name is required | Cancel | X | Facebook | LinkedIn | © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy",
+  "badgeAfterFinish": "3",
+  "detailUrl": "https://www.saucedemo.com/inventory-item.html?id=5",
+  "detailName": "Sauce Labs Fleece Jacket",
+  "dialogsTotal": [],
+  "errors": [
+   "console: Permissions policy violation: unload is not allowed in this document.",
+   "console: Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+   "console: Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+   "console: Failed to load resource: the server responded with a status of 404 ()",
+   "console: Permissions policy violation: unload is not allowed in this document.",
+   "console: Failed to load resource: the server responded with a status of 404 ()",
+   "console: Permissions policy violation: unload is not allowed in this document.",
+   "console: Failed to load resource: the server responded with a status of 404 ()",
+   "console: Permissions policy violation: unload is not allowed in this document."
+  ]
+ },
+ "error_user": {
+  "loginMs": 65,
+  "items": [
+   {
+    "name": "Sauce Labs Backpack",
+    "price": "$29.99",
+    "img": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Sauce Labs Bike Light",
+    "price": "$9.99",
+    "img": "/assets/bike-light-1200x1500-DxcZRFOA.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Sauce Labs Bolt T-Shirt",
+    "price": "$15.99",
+    "img": "/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Sauce Labs Fleece Jacket",
+    "price": "$49.99",
+    "img": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Sauce Labs Onesie",
+    "price": "$7.99",
+    "img": "/assets/red-onesie-1200x1500-BrSuq0ic.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Test.allTheThings() T-Shirt (Red)",
+    "price": "$15.99",
+    "img": "/assets/red-tatt-1200x1500-E-qp6aYf.jpg",
+    "btn": "Add to cart"
+   }
+  ],
+  "sortZA": [
+   "Sauce Labs Backpack",
+   "Sauce Labs Bike Light",
+   "Sauce Labs Bolt T-Shirt",
+   "Sauce Labs Fleece Jacket",
+   "Sauce Labs Onesie",
+   "Test.allTheThings() T-Shirt (Red)"
+  ],
+  "sortLoHi": [
+   "$29.99",
+   "$9.99",
+   "$15.99",
+   "$49.99",
+   "$7.99",
+   "$15.99"
+  ],
+  "dialogsAfterSort": [
+   "Sorting is broken! This error has been reported to Backtrace.",
+   "Sorting is broken! This error has been reported to Backtrace."
+  ],
+  "add": {
+   "sauce-labs-backpack": "ok(Remove shown)",
+   "sauce-labs-bike-light": "ok(Remove shown)",
+   "sauce-labs-bolt-t-shirt": "NO Remove button",
+   "sauce-labs-fleece-jacket": "NO Remove button",
+   "sauce-labs-onesie": "ok(Remove shown)",
+   "test.allthethings()-t-shirt-(red)": "NO Remove button"
+  },
+  "badgeAfterAdd": "3",
+  "remove": {
+   "sauce-labs-backpack": "Remove still shown",
+   "sauce-labs-bike-light": "Remove still shown",
+   "sauce-labs-bolt-t-shirt": "n/a(no Remove)",
+   "sauce-labs-fleece-jacket": "n/a(no Remove)",
+   "sauce-labs-onesie": "Remove still shown",
+   "test.allthethings()-t-shirt-(red)": "n/a(no Remove)"
+  },
+  "badgeAfterRemove": "3",
+  "dialogsAfterAdd": [
+   "Sorting is broken! This error has been reported to Backtrace.",
+   "Sorting is broken! This error has been reported to Backtrace."
+  ],
+  "badgeBeforeCart": "3",
+  "cartUrl": "https://www.saucedemo.com/cart.html",
+  "cart": [
+   "1 | Sauce Labs Backpack | carry.allTheThings() with the slee ...$29.99",
+   "1 | Sauce Labs Bike Light | A red light isn't the desired st ...$9.99",
+   "1 | Sauce Labs Onesie | Rib snap infant onesie for the junio ...$7.99"
+  ],
+  "formValues": [
+   "firstName",
+   "lastName",
+   "postalCode",
+   "continue",
+   "Maksym",
+   "",
+   "49000",
+   "Continue"
+  ],
+  "afterContinueUrl": "https://www.saucedemo.com/checkout-step-two.html",
+  "formError": null,
+  "overview": "Open Menu | Swag Labs | 3 | Checkout: Overview | QTYDescription | 1 | Sauce Labs Backpack | carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection. | $29.99 | 1 | Sauce Labs Bike Light | A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included. | $9.99 | 1 | Sauce Labs Onesie | Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel. | $7.99 | Payment Information: | SauceCard #31337 | Shipping Information: | Free",
+  "finishUrl": "https://www.saucedemo.com/checkout-step-two.html",
+  "finishText": "Open Menu | Swag Labs | 3 | Checkout: Overview | QTYDescription | 1 | Sauce Labs Backpack | carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection. | $29.99 | 1 | Sauce Labs Bike Light | A red light isn't the desired stat",
+  "badgeAfterFinish": "3",
+  "detailUrl": "https://www.saucedemo.com/inventory-item.html?id=4",
+  "detailName": "Sauce Labs Backpack",
+  "dialogsTotal": [
+   "Sorting is broken! This error has been reported to Backtrace.",
+   "Sorting is broken! This error has been reported to Backtrace."
+  ],
+  "errors": [
+   "console: Permissions policy violation: unload is not allowed in this document.",
+   "console: Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+   "console: Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+   "console: Failed to load resource: the server responded with a status of 404 ()",
+   "console: Permissions policy violation: unload is not allowed in this document.",
+   "Failed to add item to the cart.",
+   "Failed to add item to the cart.",
+   "Failed to add item to the cart.",
+   "Failed to remove item from cart.",
+   "Failed to remove item from cart.",
+   "Failed to remove item from cart.",
+   "console: Failed to load resource: the server responded with a status of 404 ()",
+   "console: Permissions policy violation: unload is not allowed in this document.",
+   "Failed to add item to the cart.",
+   "Cannot read properties of undefined (reading 'value')",
+   "wa.cesetRart is not a function",
+   "console: Failed to load resource: the server responded with a status of 404 ()",
+   "console: Permissions policy violation: unload is not allowed in this document.",
+   "console: Error: This component failed to render!\n    at nf (https://www.saucedemo.com/assets/index-DnLqFcJI.js:573:50580)\n    at xo (https://www.saucedemo.com/assets/index-DnLqFcJI.js:15:47498)\n    at pc (http"
+  ]
+ },
+ "visual_user": {
+  "loginMs": 76,
+  "items": [
+   {
+    "name": "Sauce Labs Backpack",
+    "price": "$17.78",
+    "img": "/assets/sl-404-Cq1a9k9X.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Sauce Labs Bike Light",
+    "price": "$16.78",
+    "img": "/assets/bike-light-1200x1500-DxcZRFOA.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Sauce Labs Bolt T-Shirt",
+    "price": "$54.55",
+    "img": "/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Sauce Labs Fleece Jacket",
+    "price": "$18",
+    "img": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Sauce Labs Onesie",
+    "price": "$33.22",
+    "img": "/assets/red-onesie-1200x1500-BrSuq0ic.jpg",
+    "btn": "Add to cart"
+   },
+   {
+    "name": "Test.allTheThings() T-Shirt (Red)",
+    "price": "$19.05",
+    "img": "/assets/red-tatt-1200x1500-E-qp6aYf.jpg",
+    "btn": "Add to cart"
+   }
+  ],
+  "sortZA": [
+   "Test.allTheThings() T-Shirt (Red)",
+   "Sauce Labs Onesie",
+   "Sauce Labs Fleece Jacket",
+   "Sauce Labs Bolt T-Shirt",
+   "Sauce Labs Bike Light",
+   "Sauce Labs Backpack"
+  ],
+  "sortLoHi": [
+   "$73.56",
+   "$30.12",
+   "$29.71",
+   "$20.16",
+   "$76.91",
+   "$86.47"
+  ],
+  "dialogsAfterSort": [],
+  "add": {
+   "sauce-labs-backpack": "ok(Remove shown)",
+   "sauce-labs-bike-light": "ok(Remove shown)",
+   "sauce-labs-bolt-t-shirt": "ok(Remove shown)",
+   "sauce-labs-fleece-jacket": "ok(Remove shown)",
+   "sauce-labs-onesie": "ok(Remove shown)",
+   "test.allthethings()-t-shirt-(red)": "ok(Remove shown)"
+  },
+  "badgeAfterAdd": "6",
+  "remove": {
+   "sauce-labs-backpack": "ok",
+   "sauce-labs-bike-light": "ok",
+   "sauce-labs-bolt-t-shirt": "ok",
+   "sauce-labs-fleece-jacket": "ok",
+   "sauce-labs-onesie": "ok",
+   "test.allthethings()-t-shirt-(red)": "ok"
+  },
+  "badgeAfterRemove": null,
+  "dialogsAfterAdd": [],
+  "badgeBeforeCart": "3",
+  "cartUrl": "https://www.saucedemo.com/cart.html",
+  "cart": [
+   "1 | Sauce Labs Backpack | carry.allTheThings() with the slee ...$29.99",
+   "1 | Sauce Labs Bike Light | A red light isn't the desired st ...$9.99",
+   "1 | Sauce Labs Bolt T-Shirt | Get your testing superhero on  ...$15.99"
+  ],
+  "formValues": [
+   "firstName",
+   "lastName",
+   "postalCode",
+   "continue",
+   "Maksym",
+   "Dziuman",
+   "49000",
+   "Continue"
+  ],
+  "afterContinueUrl": "https://www.saucedemo.com/checkout-step-two.html",
+  "formError": null,
+  "overview": "Open Menu | Swag Labs | 3 | Checkout: Overview | QTYDescription | 1 | Sauce Labs Backpack | carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection. | $29.99 | 1 | Sauce Labs Bike Light | A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included. | $9.99 | 1 | Sauce Labs Bolt T-Shirt | Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt. | $15.99 | Payment Information: | SauceCard #31337 | Shipping Information: | Free Pony Exp",
+  "finishUrl": "https://www.saucedemo.com/checkout-complete.html",
+  "finishText": "Open Menu | Swag Labs | Checkout: Complete! | Thank you for your order! | Your order has been dispatched, and will arrive just as fast as the pony can get there! | Back Home | Generate PDF order | X | Facebook | LinkedIn | © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy",
+  "badgeAfterFinish": null,
+  "detailUrl": "https://www.saucedemo.com/inventory-item.html?id=4",
+  "detailName": "Sauce Labs Backpack",
+  "dialogsTotal": [],
+  "errors": [
+   "console: Permissions policy violation: unload is not allowed in this document.",
+   "console: Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+   "console: Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+   "console: Failed to load resource: the server responded with a status of 404 ()",
+   "console: Permissions policy violation: unload is not allowed in this document.",
+   "console: Failed to load resource: the server responded with a status of 404 ()",
+   "console: Permissions policy violation: unload is not allowed in this document.",
+   "console: Failed to load resource: the server responded with a status of 404 ()",
+   "console: Permissions policy violation: unload is not allowed in this document."
+  ]
+ },
+ "locked_out_user": {
+  "loginMs": 41,
+  "error": "Epic sadface: Sorry, this user has been locked out.",
+  "url": "https://www.saucedemo.com/"
+ }
+}
