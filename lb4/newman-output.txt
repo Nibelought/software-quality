@@ -1,0 +1,43 @@
+newman
+
+Lab 4 - API Testing
+
+→ 01 GET with Params
+  GET https://postman-echo.com/get?name=Maksym&role=student [200 OK, 1.35kB, 262ms]
+  ✓  Status code is 200
+  ✓  Content-Type is JSON
+  ✓  Query param name is Maksym
+  ✓  Query param role is student
+
+→ 02 POST JSON
+  POST https://postman-echo.com/post [200 OK, 1.36kB, 176ms]
+  ✓  Status code is 200
+  ✓  Response contains data
+  ✓  Product is Backpack
+  ✓  Quantity is 2
+  ✓  Quantity is a number
+
+→ 03 Negative - 404
+  GET https://postman-echo.com/status/404 [404 Not Found, 466B, 171ms]
+  ✓  Status code is 404
+  ✓  Response status is 404
+
+┌─────────────────────────┬────────────────────┬────────────────────┐
+│                         │           executed │             failed │
+├─────────────────────────┼────────────────────┼────────────────────┤
+│              iterations │                  1 │                  0 │
+├─────────────────────────┼────────────────────┼────────────────────┤
+│                requests │                  3 │                  0 │
+├─────────────────────────┼────────────────────┼────────────────────┤
+│            test-scripts │                  3 │                  0 │
+├─────────────────────────┼────────────────────┼────────────────────┤
+│      prerequest-scripts │                  0 │                  0 │
+├─────────────────────────┼────────────────────┼────────────────────┤
+│              assertions │                 11 │                  0 │
+├─────────────────────────┴────────────────────┴────────────────────┤
+│ total run duration: 656ms                                         │
+├───────────────────────────────────────────────────────────────────┤
+│ total data received: 1.23kB (approx)                              │
+├───────────────────────────────────────────────────────────────────┤
+│ average response time: 203ms [min: 171ms, max: 262ms, s.d.: 41ms] │
+└───────────────────────────────────────────────────────────────────┘
