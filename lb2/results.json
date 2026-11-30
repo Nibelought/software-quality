@@ -1,0 +1,32 @@
+[
+  {
+    "id": "TC-LOGIN-01",
+    "before": "https://www.saucedemo.com/",
+    "url": "https://www.saucedemo.com/inventory.html",
+    "err": [],
+    "title": [
+      "Products"
+    ],
+    "pageTitle": "Swag Labs"
+  },
+  {
+    "id": "TC-LOGIN-02",
+    "before": "https://www.saucedemo.com/",
+    "url": "https://www.saucedemo.com/",
+    "err": [
+      "Epic sadface: Username and password do not match any user in this service"
+    ],
+    "title": [],
+    "pageTitle": "Swag Labs"
+  },
+  {
+    "id": "TC-LOGIN-03",
+    "before": "https://www.saucedemo.com/",
+    "url": "https://www.saucedemo.com/",
+    "err": [
+      "Epic sadface: Sorry, this user has been locked out."
+    ],
+    "title": [],
+    "pageTitle": "Swag Labs"
+  }
+]
